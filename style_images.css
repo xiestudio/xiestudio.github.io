@@ -125,7 +125,7 @@ body {
 .container[data-active-group="20"] .image:not([data-group="20"]),
 .container[data-active-group="21"] .image:not([data-group="21"]),
 .container[data-active-group="22"] .image:not([data-group="22"]),
-.container[data-active-group="23"] .image:not([data-group="23"])，
+.container[data-active-group="23"] .image:not([data-group="23"]),
 .container[data-active-group="24"] .image:not([data-group="24"]),
 .container[data-active-group="25"] .image:not([data-group="25"]),
 .container[data-active-group="26"] .image:not([data-group="26"]),
@@ -156,7 +156,7 @@ body {
 .container[data-active-group="20"] .image:not([data-group="20"]) img,
 .container[data-active-group="21"] .image:not([data-group="21"]) img,
 .container[data-active-group="22"] .image:not([data-group="22"]) img,
-.container[data-active-group="23"] .image:not([data-group="23"]) img，
+.container[data-active-group="23"] .image:not([data-group="23"]) img,
 .container[data-active-group="24"] .image:not([data-group="24"]) img,
 .container[data-active-group="25"] .image:not([data-group="25"]) img,
 .container[data-active-group="26"] .image:not([data-group="26"]) img,
@@ -188,10 +188,10 @@ body {
 .container[data-active-group="20"] .text[data-group="20"] p,
 .container[data-active-group="21"] .text[data-group="21"] p,
 .container[data-active-group="22"] .text[data-group="22"] p,
-.container[data-active-group="23"] .text[data-group="23"] p，
-.container[data-active-group="24"] .text[data-group="24"] p，
-.container[data-active-group="25"] .text[data-group="25"] p，
-.container[data-active-group="26"] .text[data-group="26"] p，
+.container[data-active-group="23"] .text[data-group="23"] p,
+.container[data-active-group="24"] .text[data-group="24"] p,
+.container[data-active-group="25"] .text[data-group="25"] p,
+.container[data-active-group="26"] .text[data-group="26"] p,
 .container[data-active-group="27"] .text[data-group="27"] p
 {
     color: rgb(0, 0, 0, 1);
