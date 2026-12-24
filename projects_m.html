@@ -144,11 +144,11 @@
 
 
             
-            // special rule: when scrolled to very top, always highlight group 8
+            // special rule: when scrolled to very top, always highlight the first group // 261224:group8
             if (window.pageYOffset <= 0) {
                 hit = '8';
             } 
-            // special rule: when scrolled to very bottom, always highlight group 12
+            // special rule: when scrolled to very bottom, always highlight the last group // 261224:group14
             else if (isAtBottom) {
                 hit = '14';
             }

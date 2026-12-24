@@ -5,6 +5,10 @@
     rclone sync "D:\Github\xiestudio.github.io\img" r2:r2-img -P
     rclone size r2:r2-img       可以省略 verify total
 
+
+//images同理projects
+
+
 2 copy project_00_*.html
     改 title
     改 图
@@ -22,6 +26,7 @@
 
 6 改 style_projects_m.css
     加一组
+
 
 * 如果有问题 cloudflare - xiestudio.com - cache - configuration - purge everything
 * 如果还有问题 ctrl f5 很可能是本地浏览器cache问题
